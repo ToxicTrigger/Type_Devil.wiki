@@ -5,4 +5,4 @@
 
 0. 이클립스(추천) 에 안드로이드 개발을 위한 환경이 설치 되어 있어야 합니다. ( ADT )
 1. 안드로이드 2.3 버전 이상의 API 가 설치 되어 있어야 합니다.
-2. 자바 1.6 버전이상의 SDK(Software Development Kit의 약자. Java 는 JDK 라고도 부릅니다) 가 설치 되어 있어야 합니다.
+2. 자바 1.6 버전이상의 SDK*Software Development Kit의 약자. Java 는 JDK 라고도 부릅니다* 가 설치 되어 있어야 합니다.
